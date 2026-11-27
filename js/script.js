@@ -103,30 +103,6 @@
     });
   });
 
-  /* ---------- Hero mockup pointer tilt ---------- */
-  const mock = document.getElementById('heroMock');
-  if (mock && window.matchMedia('(pointer: fine)').matches) {
-    const card = mock.querySelector('.mock-card');
-    let raf = 0;
-    const onMove = (e) => {
-      const rect = mock.getBoundingClientRect();
-      const cx = rect.left + rect.width / 2;
-      const cy = rect.top + rect.height / 2;
-      const dx = (e.clientX - cx) / rect.width;
-      const dy = (e.clientY - cy) / rect.height;
-      cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => {
-        card.style.transform = `rotateY(${-6 + dx * 6}deg) rotateX(${6 - dy * 6}deg)`;
-      });
-    };
-    const reset = () => {
-      cancelAnimationFrame(raf);
-      card.style.transform = '';
-    };
-    mock.addEventListener('mousemove', onMove);
-    mock.addEventListener('mouseleave', reset);
-  }
-
   /* ---------- Year ---------- */
   const year = new Date().getFullYear();
   document.querySelectorAll('[data-year]').forEach((n) => (n.textContent = year));
