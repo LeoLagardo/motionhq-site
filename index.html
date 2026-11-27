@@ -95,6 +95,7 @@
         <a href="#dashboard">Dashboard</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
       </nav>
       <div class="nav-cta">
         <a href="https://admin.motionhq.site/login" class="link-muted">Log in</a>
@@ -109,6 +110,7 @@
       <a href="#dashboard">Dashboard</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
       <a href="https://admin.motionhq.site/login" class="link-muted">Log in</a>
       <a href="signup.html" class="btn btn-primary">Start free trial</a>
     </div>
@@ -912,6 +914,120 @@
       </div>
     </section>
 
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-kicker"><span class="tick"></span> Contact</span>
+            <h2 class="h2">Talk to our team</h2>
+            <p class="section-sub">Have questions about migrating from spreadsheets, pricing for multiple branches, or
+              scheduling a live walkthrough? Send us a message and we'll get back within one business day.</p>
+            <div class="contact-highlights">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <div>
+                  <b>Direct response</b>
+                  <span>Replies from our onboarding &amp; support team within 24 hours.</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                    <line x1="16" y1="2" x2="16" y2="6" />
+                    <line x1="8" y1="2" x2="8" y2="6" />
+                    <line x1="3" y1="10" x2="21" y2="10" />
+                  </svg>
+                </div>
+                <div>
+                  <b>Live walkthroughs</b>
+                  <span>15-minute product demos tailored to your gym or studio workflow.</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <div>
+                  <b>Data migration help</b>
+                  <span>Free CSV &amp; spreadsheet import assistance for members and plans.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card contact-card reveal">
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+              <!-- Replace with your Web3Forms access key from https://web3forms.com -->
+              <input type="hidden" name="access_key" value="864e7ca4-c4ed-496e-94eb-84a8be697319" />
+              <input type="hidden" name="subject" value="New Contact Inquiry — MotionHQ" />
+              <input type="hidden" name="from_name" value="MotionHQ Website" />
+              <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactName">Full name</label>
+                  <input class="form-control" type="text" id="contactName" name="name" placeholder="Rohan Khanna"
+                    required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactGym">Gym or studio name</label>
+                  <input class="form-control" type="text" id="contactGym" name="gym_name"
+                    placeholder="Ironhouse Fitness" />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contactEmail">Work email</label>
+                  <input class="form-control" type="email" id="contactEmail" name="email" placeholder="rohan@ironhouse.in"
+                    required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contactPhone">Phone number</label>
+                  <input class="form-control" type="tel" id="contactPhone" name="phone" placeholder="+91 98765 43210" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactTopic">How can we help?</label>
+                <select class="form-control" id="contactTopic" name="topic">
+                  <option value="Product demo">Schedule a product demo</option>
+                  <option value="Pricing &amp; plans">Pricing &amp; plans question</option>
+                  <option value="Multi-branch setup">Multi-branch / chain setup</option>
+                  <option value="Data migration">Migrating from spreadsheets or another tool</option>
+                  <option value="General">General inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contactMessage">Message</label>
+                <textarea class="form-control form-textarea" id="contactMessage" name="message" rows="4"
+                  placeholder="Tell us about your gym, member count, or what you'd like to see..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="contactSubmit">Send message</button>
+              <div id="contactStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- FINAL CTA -->
     <section class="section" id="cta">
       <div class="container">
@@ -966,7 +1082,7 @@
         <div>
           <h5>Company</h5>
           <a href="#">About</a>
-          <a href="#">Contact</a>
+          <a href="#contact">Contact</a>
           <a href="#">Careers</a>
         </div>
         <div>

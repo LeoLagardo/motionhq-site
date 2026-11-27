@@ -103,6 +103,61 @@
     });
   });
 
+  /* ---------- Contact form (Web3Forms) ---------- */
+  const contactForm = document.getElementById('contactForm');
+  const contactStatus = document.getElementById('contactStatus');
+  const contactSubmit = document.getElementById('contactSubmit');
+
+  if (contactForm && contactStatus && contactSubmit) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const formData = new FormData(contactForm);
+      const accessKey = (formData.get('access_key') || '').toString().trim();
+
+      if (!accessKey || accessKey === '864e7ca4-c4ed-496e-94eb-84a8be697319') {
+        contactStatus.textContent = 'Web3Forms access key is not configured yet. Please add your access key to the form.';
+        contactStatus.className = 'form-status error';
+        contactStatus.hidden = false;
+        return;
+      }
+
+      const defaultBtnText = contactSubmit.textContent;
+      contactSubmit.disabled = true;
+      contactSubmit.textContent = 'Sending...';
+      contactStatus.hidden = true;
+
+      try {
+        const payload = Object.fromEntries(formData.entries());
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          contactStatus.textContent = 'Thanks for reaching out! Your message has been sent and we will reply shortly.';
+          contactStatus.className = 'form-status success';
+          contactStatus.hidden = false;
+          contactForm.reset();
+        } else {
+          throw new Error(result.message || 'Unable to send message.');
+        }
+      } catch (err) {
+        contactStatus.textContent = err.message || 'Something went wrong. Please try again.';
+        contactStatus.className = 'form-status error';
+        contactStatus.hidden = false;
+      } finally {
+        contactSubmit.disabled = false;
+        contactSubmit.textContent = defaultBtnText;
+      }
+    });
+  }
+
   /* ---------- Year ---------- */
   const year = new Date().getFullYear();
   document.querySelectorAll('[data-year]').forEach((n) => (n.textContent = year));
