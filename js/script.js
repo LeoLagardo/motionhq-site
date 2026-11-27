@@ -115,7 +115,7 @@
       const formData = new FormData(contactForm);
       const accessKey = (formData.get('access_key') || '').toString().trim();
 
-      if (!accessKey || accessKey === '864e7ca4-c4ed-496e-94eb-84a8be697319') {
+      if (!accessKey) {
         contactStatus.textContent = 'Web3Forms access key is not configured yet. Please add your access key to the form.';
         contactStatus.className = 'form-status error';
         contactStatus.hidden = false;
