@@ -4,13 +4,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>MotionHQ — Gym operations, attendance, and billing</title>
+  <title>MotionHQ — Gym Management Software, Attendance &amp; Billing</title>
   <meta name="description"
     content="MotionHQ helps gym and studio owners manage members, daily check-ins, billing, trainers, and classes from one operational dashboard." />
-  <meta property="og:title" content="MotionHQ — Gym operations, attendance, and billing" />
+  <link rel="canonical" href="https://www.motionhq.site/" />
+  <meta property="og:title" content="MotionHQ — Gym Management Software, Attendance &amp; Billing" />
   <meta property="og:description"
     content="Manage members, daily check-ins, billing, trainers, and classes in one place." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.motionhq.site/" />
+  <meta property="og:site_name" content="MotionHQ" />
+  <meta property="og:image" content="https://www.motionhq.site/assests/images/og-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MotionHQ — Gym Management Software, Attendance &amp; Billing" />
+  <meta name="twitter:description"
+    content="Manage members, daily check-ins, billing, trainers, and classes in one place." />
+  <meta name="twitter:image" content="https://www.motionhq.site/assests/images/og-preview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -18,6 +27,57 @@
     rel="stylesheet" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.motionhq.site/#organization",
+        "name": "MotionHQ",
+        "url": "https://www.motionhq.site/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.motionhq.site/assests/images/logo.png",
+          "width": 512,
+          "height": 512
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.motionhq.site/#website",
+        "url": "https://www.motionhq.site/",
+        "name": "MotionHQ",
+        "publisher": { "@id": "https://www.motionhq.site/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "MotionHQ",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.motionhq.site/",
+        "description": "Gym and studio operations software for managing members, daily check-ins, billing, trainers, and classes.",
+        "publisher": { "@id": "https://www.motionhq.site/#organization" },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Starter",
+            "price": "0",
+            "priceCurrency": "INR",
+            "description": "Up to 100 members, attendance tracking, billing records, and basic reports."
+          },
+          {
+            "@type": "Offer",
+            "name": "Growth",
+            "price": "2499",
+            "priceCurrency": "INR",
+            "description": "Up to 500 members, advanced analytics, WhatsApp automation, trainer management, and class scheduling."
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -26,7 +86,7 @@
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="MotionHQ home">
         <span class="brand-mark" aria-hidden="true">
-          <img src="assests/images/logo.png" alt="" />
+          <img src="assests/images/logo.png" alt="" width="512" height="512" />
         </span>
         <span class="brand-name">MotionHQ</span>
       </a>
@@ -37,7 +97,7 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="nav-cta">
-        <a href="#" class="link-muted" onclick="redirectToLogin()">Log in</a>
+        <a href="https://admin.motionhq.site/login" class="link-muted">Log in</a>
         <a href="signup.html" class="btn btn-primary btn-sm">Start free trial</a>
       </div>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -49,7 +109,7 @@
       <a href="#dashboard">Dashboard</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a href="#" class="link-muted" onclick="redirectToLogin()">Log in</a>
+      <a href="https://admin.motionhq.site/login" class="link-muted">Log in</a>
       <a href="signup.html" class="btn btn-primary">Start free trial</a>
     </div>
   </header>
@@ -59,7 +119,7 @@
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
-          <div class="hero-copy reveal">
+          <div class="hero-copy">
             <h1 class="h1">Manage members, check-ins, and billing in one place</h1>
             <p class="lead">
               Built for gym and studio owners to run the front desk, track attendance, and collect dues without
@@ -101,7 +161,7 @@
             </ul>
           </div>
 
-          <div class="hero-mock reveal" id="heroMock">
+          <div class="hero-mock" id="heroMock">
             <div class="mock-card">
               <div class="mock-top">
                 <div class="mock-title">Front desk · Ironhouse Andheri</div>
@@ -421,8 +481,8 @@
           <div class="dash">
             <div class="dash-side">
               <div class="brand small">
-                <span class="brand-mark sm">
-                  <img src="assests/images/logo.png" alt="" />
+                <span class="brand-mark sm" aria-hidden="true">
+                  <img src="assests/images/logo.png" alt="" width="512" height="512" />
                 </span>
                 <span class="brand-name sm">MotionHQ</span>
               </div>
@@ -872,9 +932,9 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="foot-brand">
-        <a href="#top" class="brand">
-          <span class="brand-mark">
-            <img src="assests/images/logo.png" alt="" />
+        <a href="#top" class="brand" aria-label="MotionHQ home">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assests/images/logo.png" alt="" width="512" height="512" />
           </span>
           <span class="brand-name">MotionHQ</span>
         </a>

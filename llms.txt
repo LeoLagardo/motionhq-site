@@ -1,0 +1,24 @@
+# MotionHQ
+
+> Gym operations software for studios, independent gyms, and multi-branch fitness teams.
+
+MotionHQ helps gym and studio owners manage members, daily front-desk check-ins, billing, trainers, and classes from one operational dashboard.
+
+## Core Features
+- **Member management:** Member profiles, active plans, freezes, and visit history in one record.
+- **Attendance and check-ins:** Timestamped front-desk check-ins and full visit history.
+- **Staff access control:** Role-based permissions for owners, admins, and floor trainers.
+- **Dashboard and analytics:** Live overview of active members, monthly revenue, and daily attendance.
+- **Payments record:** Track collected payments, pending dues, and invoices.
+- **Mobile friendly:** Accessible across desktop, tablet, and phone.
+
+## Pricing (INR)
+- **Starter:** ₹0/month — Up to 100 members, attendance tracking, billing records, basic reports.
+- **Growth:** ₹2,499/month — Up to 500 members, advanced analytics, WhatsApp automation, trainer management, class scheduling.
+- **Pro:** Custom — Unlimited members, white-label portal, priority support, multi-branch management.
+- All plans include a 14-day free trial with no credit card required.
+
+## Links
+- Homepage: https://www.motionhq.site/
+- Start free trial: https://www.motionhq.site/signup.html
+- App login: https://admin.motionhq.site/login

@@ -4,7 +4,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Create Account — MotionHQ</title>
+  <title>Start Your 14-Day Free Trial — MotionHQ</title>
+  <meta name="description"
+    content="Create your MotionHQ gym workspace in minutes. Track members, daily check-ins, attendance, and billing with a 14-day free trial." />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="https://www.motionhq.site/signup.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -96,7 +100,7 @@
       height: 18px;
     }
 
-    .feature-card h3 {
+    .feature-card h2 {
       font-size: 14px;
       font-weight: 500;
       margin: 0 0 4px;
@@ -325,9 +329,9 @@
       <!-- Left Brand Section -->
       <div class="info-section">
         <div>
-          <a href="index.html" class="brand-header">
-            <span class="brand-mark">
-              <img src="assests/images/logo.png" alt="" />
+          <a href="/" class="brand-header" aria-label="MotionHQ home">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="assests/images/logo.png" alt="" width="512" height="512" />
             </span>
             <span class="brand-name">MotionHQ</span>
           </a>
@@ -345,7 +349,7 @@
                 </svg>
               </div>
               <div>
-                <h3>Live attendance and dues</h3>
+                <h2>Live attendance and dues</h2>
                 <p>Track membership growth, check-ins, and pending payments together</p>
               </div>
             </div>
@@ -358,7 +362,7 @@
                 </svg>
               </div>
               <div>
-                <h3>Multi-branch ready</h3>
+                <h2>Multi-branch ready</h2>
                 <p>Manage trainers, schedules, and branch permissions from one account</p>
               </div>
             </div>
@@ -366,7 +370,11 @@
         </div>
 
         <div class="promo-banner">
-          <img src="assests/images/onboarding.png" alt="MotionHQ onboarding preview" />
+          <picture>
+            <source srcset="assests/images/onboarding.webp" type="image/webp" />
+            <img src="assests/images/onboarding.png" alt="MotionHQ onboarding preview" width="1200" height="686"
+              decoding="async" />
+          </picture>
         </div>
       </div>
 
@@ -458,7 +466,7 @@
           </button>
 
           <div class="signin-text">
-            Already using MotionHQ? <a href="#" id="signinLink">Log in</a>
+            Already using MotionHQ? <a href="https://admin.motionhq.site/login" id="signinLink">Log in</a>
           </div>
         </form>
       </div>
@@ -474,7 +482,7 @@
     </div>
   </div>
 
-  <script src="js/signup.js"></script>
+  <script src="js/signup.js" defer></script>
 </body>
 
 </html>
